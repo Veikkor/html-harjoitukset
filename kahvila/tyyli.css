@@ -45,3 +45,16 @@ p {
     margin-bottom: 2rem;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
+.kuva-ryhma {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.kuva-ryhma img {
+    max-width: 400px;
+    height: auto;
+    border-radius: 8px;
+}
