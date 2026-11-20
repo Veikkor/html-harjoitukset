@@ -127,3 +127,10 @@ label {
     color: #4A3325;
     text-decoration: underline;
 }
+#footer {
+    background-color: #6F4E37;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
