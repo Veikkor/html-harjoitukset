@@ -58,3 +58,13 @@ p {
     height: auto;
     border-radius: 8px;
 }
+.tiedot-lista,
+.ohje-lista {
+    padding-left: 20px;
+}
+
+.tiedot-lista li,
+.ohje-lista li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
