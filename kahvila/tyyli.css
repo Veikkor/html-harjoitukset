@@ -115,3 +115,15 @@ label {
 .nappi:hover {
     background-color: #4A3325;
 }
+.linkki {
+    color: #6F4E37;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.linkki:hover {
+    color: #4A3325;
+    text-decoration: underline;
+}
