@@ -68,3 +68,24 @@ p {
     margin-bottom: 10px;
     padding-left: 10px;
 }
+.aika-taulukko {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.aika-taulukko th,
+.aika-taulukko td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.aika-taulukko th {
+    background-color: #6F4E37;
+    color: white;
+}
+
+.aika-taulukko tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
