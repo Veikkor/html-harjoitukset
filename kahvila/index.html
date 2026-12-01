@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Oma kahvila</title>
+    <link rel="stylesheet" href="tyyli.css">
 </head>
 <body>
 <header id="header"> 
@@ -40,7 +41,8 @@
         </section>
         <section class="osio">
             <h2>Lounaslista</h2>
-            <table class="aika-taulukko">
+            <button class="nappi" onclick="vaihda()">Näytä / piilota lounaslista</button>
+            <table class="aika-taulukko" id="aikataulu">
                 <tr>
                     <th>Päivä</th>
                     <th>Aika</th>
@@ -85,5 +87,17 @@
         <p>© 2026 Oma kahvila: ebg. Kaikki oikeudet pidätetään.</p>
         <p>Toteuttanut: Veikka-Viljami Lampi</p>
     </footer>
+<script>
+    function vaihda() {
+        let taulukko = document.getElementById("aikataulu");
+        
+        if (taulukko.style.display === "none") {
+            taulukko.style.display = "";       // tyhjä = normaali näkyvyys
+        } else {
+            taulukko.style.display = "none";   // piilotetaan
+        }
+}
+
+</script>
 </body>
 </html>
