@@ -23,6 +23,9 @@
                 <img src="kuvat/leivos.jpg" alt="Tuore leivos">
                 <img src="kuvat/jagermaister.jpg" alt="Juomista">
             </div>
+            <button class="nappi" onclick="lisaaKiinnostus()">Tykkään tästä kahvilasta!</button>
+            <p>Tykkääjiä tähän mennessä: <span id="maara">0</span></p>
+
         </section>
         <section class="osio">
             <h2>Valikoima ja tilaaminen</h2>
@@ -67,14 +70,15 @@
         </section>
         <section class="osio">
             <h2>Pöytävaraus</h2>
-            <form method="post" action="#">
+            <form method="post" action="#" id="lomake" novalidate>
                 <label for="nimi">Nimi</label>
                 <input type="text" id="nimi" name="nimi" class="lomake-kentta">
                 <label for="sahkoposti">Sähköposti</label>
                 <input type="email" id="sahkoposti" name="sahkoposti" class="lomake-kentta">
                 <label for="viesti">Viestisi</label>
                 <textarea id="viesti" name="viesti" class="lomake-kentta"></textarea>
-                <button type="submit" class="nappi">Lähetä varaus</button>
+                <p id="lomakeVirhe" style="color: #b00020;"></p>
+                <button type="submit" class="nappi">Varaa pöytä</button>
             </form>
         </section>
         <section class="osio">
@@ -97,7 +101,26 @@
             taulukko.style.display = "none";   // piilotetaan
         }
 }
-
+    let laskuri = 0;
+ 
+    function lisaaKiinnostus() {
+    laskuri++;
+    document.getElementById("maara").textContent = laskuri;
+}
+    let lomake = document.getElementById("lomake");
+    
+    lomake.addEventListener("submit", function (e) {
+    let nimi = document.getElementById("nimi").value.trim();
+    let sahkoposti = document.getElementById("sahkoposti").value.trim();
+    let virhe = document.getElementById("lomakeVirhe");
+    
+    if (nimi === "" || sahkoposti === "") {
+        e.preventDefault();               // lomaketta ei lähetetä
+        virhe.textContent = "Täytä nimi ja sähköposti.";
+    } else {
+        virhe.textContent = "";
+    }
+});
 </script>
 </body>
 </html>
